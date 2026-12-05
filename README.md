@@ -13,9 +13,9 @@
 **DataForge** é uma plataforma modular e orientada a metadados para **ingestão, validação, transformação e governança de dados** em camadas (*Bronze → Silver → Quarantine / Gold*).
 
 ### Pilares Arquiteturais em Construção
-- **Ingestão Agnóstica e Segura**: suporte a múltiplos formatos (`CSV`, `JSON`, `JSONL`, `XLS`, `XLSX`), diretório monitorado (*Directory Watcher*) e endpoint HTTP local de intake, com verificação de assinatura/magic bytes, limites de tamanho e proteção contra path traversal.
-- **Imutabilidade e Rastreabilidade**: preservação dos arquivos originais na camada *Bronze* com hash `SHA-256`, `run_id` único e relatórios estruturados de execução.
-- **Qualidade Determinística e Quarentena**: separação explícita entre registros aceitos (*Silver Parquet*) e rejeitados (*Quarantine*), sem descarte silencioso de dados.
+- **Ingestão Agnóstica**: suporte a múltiplos formatos (`CSV`, `JSON`, `JSONL`, `XLS`, `XLSX`), diretório monitorado (*Directory Watcher*) e endpoint HTTP local de intake, com verificação de assinatura/magic bytes, limites de tamanho e proteção contra path traversal.
+- **Rastreabilidade**: preservação dos arquivos originais na camada *Bronze* com hash `SHA-256`, `run_id` único e relatórios estruturados de execução.
+- **Qualidade Determinística**: separação explícita entre registros aceitos (*Silver Parquet*) e rejeitados (*Quarantine*), sem descarte silencioso de dados.
 - **Contratos de Dados & Governança**: evolução planejada para contratos YAML versionados, catálogo de metadados em PostgreSQL, object storage compatível com S3 e camada analítica read-only (API/BI).
 
 ---
