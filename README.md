@@ -25,8 +25,8 @@
 | Fase | Escopo | Status |
 |---|---|---|
 | **Phase 0** | Baseline de engenharia, governança e fronteiras de domínio (Ports & Adapters) | ✅ Concluída (Interno) |
-| **Phase 1** | MVP Ingestion (CSV/JSON/XLS/XLSX, Storage atômico, Directory Watcher, API Intake, CLI) | ✅ Concluída (Interno) |
-| **Phase 2** | Contratos YAML versionados, regras determinísticas de qualidade e quarentena auditável | 🚧 Próxima Sprint |
+| **Phase 1** | MVP Ingestion (CSV/JSON/XLS/XLSX, Storage A.t, Directory Watcher, API Intake, CLI) | ✅ Concluída (Interno) |
+| **Phase 2** | Contratos YAML versionados, regras determinísticas de qualidade e quarentena. | 🚧 Próxima Sprint |
 | **Phase 3–6** | Catálogo PostgreSQL, S3, orquestração, benchmark de escala e serving API/BI | 🗓️ Planejado |
 
 ---
