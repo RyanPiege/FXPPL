@@ -1,4 +1,4 @@
-# FXPPL — DataForge Enterprise Platform
+# FXPPL — DataForge ETL
 
 > [!WARNING]
 > **🚧 PROJETO EM DESENVOLVIMENTO ATIVO / UNDER ACTIVE DEVELOPMENT 🚧**
